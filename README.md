@@ -10,7 +10,7 @@
 </picture>
 
 <p align="center">
-  <img src="assets/what-i-do.svg" width="100%" alt="What I do: WordPress product engineering at BDTHEMES (Gutenberg blocks, Elementor widgets, admin plugins); web and mobile apps with React and React Native; local AI for Bangla with Ollama and RAG; strong fundamentals in C, Java and Spring Boot."/>
+  <img src="assets/what-i-do.svg" width="100%" alt="What I do: WordPress product engineering at BDTHEMES (Gutenberg blocks, Elementor widgets, admin plugins); web and mobile apps with React and React Native, 11 of them on Google Play; building and fine-tuning local AI models for Bangla with QLoRA, GGUF and Ollama; strong fundamentals in C, Java and Spring Boot."/>
 </p>
 
 <br/>
