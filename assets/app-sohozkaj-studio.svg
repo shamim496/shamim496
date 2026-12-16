@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="320" viewBox="0 0 328 320" role="img" aria-label="SohozKaj Studio, AI photo studio: Passport and visa photos in the exact size, AI templates and bulk edits, print-ready.">
+<title>SohozKaj Studio, AI photo studio: Passport and visa photos in the exact size, AI templates and bulk edits, print-ready.</title>
+<style>
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; }
+  .bn { font-family: 'Nirmala UI', 'Kohinoor Bangla', 'Bangla Sangam MN', 'Noto Sans Bengali', 'Hind Siliguri', sans-serif; }
+  .rise { animation: rise .9s cubic-bezier(.16,1,.3,1) backwards; }
+  @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+  .fade { animation: fade 1.2s ease backwards; }
+  @keyframes fade { from { opacity: 0; } }
+  .breathe { animation: breathe 7s ease-in-out infinite; }
+  @keyframes breathe { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+  .ping { transform-box: fill-box; transform-origin: center; animation: ping 2.2s cubic-bezier(0,0,.2,1) infinite; }
+  @keyframes ping { 0% { transform: scale(1); opacity: .8; } 75%, 100% { transform: scale(3); opacity: 0; } }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.8s ease-in-out infinite; }
+  @keyframes pulse { 0%, 100% { transform: scale(1); opacity: .7; } 50% { transform: scale(1.45); opacity: 1; } }
+  .nudge { animation: nudge 3.6s ease-in-out infinite; }
+  @keyframes nudge { 0%, 70%, 100% { transform: translate(0, 0); } 82% { transform: translate(2.5px, -2.5px); } }
+  .draw { transform-box: fill-box; transform-origin: left center; animation: draw 1.6s cubic-bezier(.16,1,.3,1) backwards; }
+  @keyframes draw { from { transform: scaleX(0); } }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .twinkle { animation: twinkle 4s ease-in-out infinite; }
+  @keyframes twinkle { 0%, 100% { opacity: 0; } 50% { opacity: .9; } }
+  .flow { stroke-dasharray: 4 7; animation: flow 1.4s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -22; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <clipPath id="clip"><rect width="328" height="320" rx="16"/></clipPath>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity="0.05"/></pattern>
+  <radialGradient id="gridFade" cx="0.5" cy="0" r="1"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="0.75" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="gridMask"><rect width="328" height="320" fill="url(#gridFade)"/></mask>
+  <radialGradient id="glow0"><stop offset="0" stop-color="#F97316" stop-opacity="0.28"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow1"><stop offset="0" stop-color="#F97316" stop-opacity="0.09"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="328" height="320" fill="#0B0E14"/>
+  <circle class="breathe" style="animation-delay:0.00s" cx="60" cy="50" r="230" fill="url(#glow0)"><animate attributeName="cx" values="60;80;60" dur="14s" repeatCount="indefinite"/></circle>
+  <circle class="breathe" style="animation-delay:-2.30s" cx="328" cy="320" r="200" fill="url(#glow1)"><animate attributeName="cx" values="328;308;328" dur="17s" repeatCount="indefinite"/></circle>
+  
+  <rect x="0" y="0" width="328" height="1" fill="#fff" fill-opacity="0.06"/>
+  <rect x="-105" y="0" width="105" height="1.2" fill="url(#edge)"><animate attributeName="x" values="-105;328" dur="4s" begin="1.6s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="0.5" y="0.5" width="327" height="319" rx="15.5" fill="none" stroke="#1E2533"/>
+<g class="rise" style="animation-delay:0.20s"><defs>
+  <clipPath id="icc"><rect x="24" y="24" width="76" height="76" rx="17"/></clipPath>
+  <filter id="icb" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="15.2"/></filter>
+  <linearGradient id="icf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F97316"/><stop offset="1" stop-color="#1E2533"/></linearGradient>
+  <linearGradient id="ics" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g class="float" style="animation-delay:-1.80s">
+  <rect class="breathe" style="animation-delay:-1.80s" x="30" y="34" width="64" height="64" rx="17" fill="#F97316" opacity="0.65" filter="url(#icb)"/>
+  <g clip-path="url(#icc)">
+    <rect x="24" y="24" width="76" height="76" fill="url(#icf)"/>
+    <text class="sans" x="62" y="71.3" font-size="25.84" font-weight="700" fill="#fff" text-anchor="middle">SS</text>
+    <image href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAQCAwMDAgQDAwMEBAQEBQkGBQUFBQsICAYJDQsNDQ0LDAwOEBQRDg8TDwwMEhgSExUWFxcXDhEZGxkWGhQWFxb/2wBDAQQEBAUFBQoGBgoWDwwPFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhb/wAARCACgAKADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD0iGOPyU/dp9wfwj0p3lx/88k/75FEH+oT/cH8qdX8iNu5++pKw3y4/wDnkn/fIo8uP/nkn/fIp1FF2FkN8uP/AJ5J/wB8ijy4/wDnkn/fIp1FF2FkN8uP/nkn/fIo8uP/AJ5J/wB8inUUXYWQ3y4/+eSf98ijy4/+eSf98inUUXYWQ3y4/wDnkn/fIo8uP/nkn/fIp1FF2FkN8uP/AJ5J/wB8ijy4/wDnkn/fIp1FF2FkN8uP/nkn/fIo8uP/AJ5J/wB8inUUXYWQ3y4/+eSf98ijy4/+eSf98inUUXYWQ3y4/wDnkn/fIpsscfkv+7T7p/hHpUlNm/1L/wC6f5UJu4NKwQf6hP8AcH8qdTYP9Qn+4P5U6h7gtgooopDCiiigAooooAKKKKACiiigAooooAKKKKACiiigAps3+pf/AHT/ACp1Nm/1L/7p/lTW4PYIP9Qn+4P5U6mwf6hP9wfyp1D3EtgooopDCiit74d+GJvFmvNpsV0lsI4TLJIybsAEDAGRk5I710YTCVsXXjh6Ebzk7JefzMq9enQpSq1XaK1bMGivVLn4LTpbu0PiCN5FUlVa1Khj6E7jj8q878KaYNY8T2OktKYhdTiNnAyVHfHvgGvUx3DmaYCtSo4mlyyqO0dU7u6XRvutziwub4LFU51KM7qGr0at968mZ9Fe+x/CrwasYU2Vw5AwWa6fJ+uDTv8AhVfgz/nwn/8AAp/8a+oXhnnX89P75f8AyJ4v+ueW/wAsvuX+Z4BRXv8A/wAKr8Gf8+E//gU/+NR3Pwo8HyQOkdrcwuwwsi3LEqfXBJFJ+GedJX56f/gT/wDkQXGWWt7S+5f5nglFWdYtG0/V7qwZw7Ws7wlgPvbWIz+lVq/P6kJU5uElqtGfVxkpRUlswoorp7TwvcTfCy58RiBi0d6uw45MIBVmHtuI/wC+TXRg8DXxbmqSvyxcn6Lcxr4inQUXUdrtJer2OYooorkNwps3+pf/AHT/ACp1Nm/1L/7p/lTW4PYIP9Qn+4P5U6mwf6hP9wfyp1D3EtgooopDNzwF4W1DxXqzWdkyRJEu+eeT7sY7cdyewr1Lwh8Nb/w1qv8AaGmeJVEpjMbrJYhldTg4I3+oBrN/Zf8A+PfWv9+H+T16tX7dwTwtltTLaOPqRbqttp8zVrNpWs12PzfiXPMZTxlTCQaUEkrWTvdJ63T7mDcaf4qlgeMeIbOMupG9NN5X3GZMZrlfC3wnXRvEdnq39uNMbSYSeWbYLv4PGd3HWvSKK+1xGQZfiatOrXg5Sg7xblJ2ej097yR83RzfF0YTp0pKKlo7Rir/AIBRXMeKviB4Y0GRoLi9+0XKcGC2HmMD6E9B+Jrj7z41xeYRZ+H3ZfWW5Cn8gp/nWGO4qyXAzdOviFzLoryfz5U7fM1wuRZlio81Kk7d3ZfnY9Xoryqx+NVsZAt7oMsa/wB6G4DH8iB/Ouz8J+N/DfiFxFY34S4P/LvOPLkP0B4P4E1WA4nyfHzUMPXTk+jvF/JSSv8AInFZHmOFjzVaTS7rVfhc5PW/hAmoazd3515o/tVw82z7KDt3MTjO7nrVU/BVcHHiJs9s2g/+Kr1iuE+Mfjq58KvbWOm28Ul3coZDJMCUjQHHQYySc/lXiZtw3wvgaFTG4uh7q1bvO7bfbm6s9PAZznmKqxw2Hqa9NI7L5HJXfgW68IA6he6Da+JbKI7nZJZI5I1Hcx8gj869BsPF3h2T4enX0URadFH5b2/ljKN08raOM8gDtg+lZ3wd8cT+K47qz1G3ijvLVQ+6IEJIhOM4PQg/zrgvjRaHw9qFzolmgj0/U501FEXgIwDIygemcH8q8lYvDZLljzPKbPDzTVnFXjPXlbduZq+jUm+lnY9B0K2ZYxYLH6VYtO6ejj102TtqmkvNXOd8X6vo2qXLvpfhuDTAzZ3JMxJ/4D90fgKxKKK/GsViqmKqurUtd9kor7kkj9Bo0Y0YKEb2Xdt/i22FNm/1L/7p/lTqbN/qX/3T/KsFuavYIP8AUJ/uD+VOpsH+oT/cH8qdQ9xLYKKKKQz1z9l//j31r/fh/k9erV5T+y//AMe+tf78P8nr1av6Q4G/5J7Dekv/AEqR+QcT/wDI3rfL/wBJQjsqIXdgqqMkk4AHrXkHjfxprPi7XD4a8GiT7OxKvPGdrTjud38Efv3/AErY/aF8Ry2Wlw+HbFm+0aiMzbPveVnAUf7x4+gPrXQfCnwnB4X8Oojop1C5UPdyd89kB9B/PJrmzSvic4zGWU4WbhSgk6s1vrtCL6Nrd/5We2BpUMuwax9ePNOWlOL203k/Tp/wbrF8GfCfRdOiSbWz/aV11KHKwofYdW+p/Ku4stM02ziEdpp9rAg6LHCqj9BVqud1/wAc+FtGuWt73VovPQ4aKJTIyn32g4/GvZoYHJ8koLljClHu7Jv1k9W/medVxWY5nVd3Kb7K+nyWxrahpGlX8RjvdNtLhT1EkKt/MVwXjX4S6bdRtdeHJDYXS/MsLMTE59j1Q+449q6zw54y8Na7OINO1WJ5z0hcGNz9AwGfwrdpYnLsnzuheUY1Iv7UbNr0ktV94UcZmOWVbJyg+zvZ+qZ5P8OfHepaPrH/AAi/jLzEdGEcdzN96M9g5/iU9m/pyOu+JXgey8XRQSPcva3duCscyruBU/wsO4zzVT40+EY/EPh5721iH9pWKFoiBzKg5MZ9fUe/1NQfATxM+t+GG0+7kL3em7U3MeZIj90n3GCD9B618/haUqWIlw/mv72lNXpye7S3i3/NHdPt8kevXmp0Vm2A9ycXaaWyb6pdn2/4JqfDXwTZeEbacx3D3V1c4Es7KF4HRVHYcnvXBftOf8jBpX/Xq/8A6EK9lrxr9pz/AJGDSv8Ar1f/ANCFTxpgsPguF54fDR5YRcbL/t5Bw5ia2JzuNatK8mnd/wDbrPMqKKK/Aj9TCmzf6l/90/yp1Nm/1L/7p/lTW4PYIP8AUJ/uD+VOpsH+oT/cH8qdQ9xLYKKKKQz1z9l//j31r/fh/k9erV5T+y//AMe+tf78P8nr1av6Q4G/5J7Dekv/AEqR+QcT/wDI3rfL/wBJR45bqPEX7Rsnn/NDYTEhTyAIVwP/AB/mvY68e+Gf7j4+axFL992ugP8Av4D/ACr2GsuDFz4fE15fHOtNv71p8jTiR8tajTXwxpxseffHXxLe6fa2nh/SHZL7VDgurbWVM7cA9ixOM9gDXMp8HL4oEbX7RboxeYYPKJOfrnOM8ZxTP2ibGebx9p3zIiXlskUbyNtRWDkHJ7Abga9Bj0PUjoq6bPeu9zZ26/ZtUztL5GGjfHOOOT6EHO4ZrwK2Bp51nWMjjqMpqlyxh7zSWl7aW1lvd6bJ20PVp4mWW5bhnhqii53ctE29bdei2steqvqeSad4DvU0G71zWNQj0i3sZSiMy72lZTj5MEfxDAI616d8D/FM/iLw7JbX8hkvdPYI8h6yofusffgg/T3rmvihE/izwRbaroEwa20gtHeabCQwiYcFhj72B0PQqcjvUP7MVvMdU1a8APkrDHFn1Ykn+Q/WuDJYrKuIsPg8FF+yqRd5Xb9po3zdlytW2T3vudeZt47KKuIxLXPCWitbk1St3d1rvba2x7DXjng1f+Ed/aCu9Li+WC7eRAo6BWXzV/LgV7HXj+rEXH7TMAi6xyxhse0OTX13FyUJ4CvH41Xgl6SvdfOx8/w/70cVSfwulJv1VrM9grxr9pz/AJGDSv8Ar1f/ANCFey141+05/wAjBpX/AF6v/wChCs/EH/kn6vrH/wBKQ+E/+RtD0l+TPMqKKK/ng/Wgps3+pf8A3T/KnU2b/Uv/ALp/lTW4PYIP9Qn+4P5U6mwf6hP9wfyp1D3EtgooopDPXP2X/wDj31r/AH4f5PXq1eE/AnxXp/h3VLu01STybe+CFZyMiN1z972IPX2r1r/hMvCn/Qw6d/4ELX9A8D5pgVkVGlKrFSjzJptJr3m+vkz8q4nwOKeaVKkabcZWs0m+iX5nm/xALeEfjda6+QRa3bLK5HTBHlyD6gc/iK9ijdZI1kRgysAVYHIIPevP/itc+EvFXhlraLxDpi3tufNtXa4UDdjlSfRhx+R7VlfA7x3EsEXhnWpgjR/JZTu3DDtGx9R2Pfp6Zyy7McLlWd1sI6idLEPng000pv4ovtfp8u5pjMHXx+WU66g/aUlyyTTu4rZrvbr8ztviR4VtfFmgmylcRXER3202M7Gx0I7qeh/+tXjXiLTviDpCvY3z6w9vt8sGGaSWF1xjAI7Y7HFfQ1FetnvCeGzWp7ZVJU6lrNx6r+8utuhwZXn9bAQ9k4KcN0n0fk+h87+CPDPjW8uimkRX+nRTYEtwzPBHgevQtjPQA17h4G8O2nhjw/HptqS7ZLzTEYMrnqx/kB6CtigkAZJwBT4f4UwmTe9GTnPa76J78q2V+vUWbZ9iMx91xUY9l17XfW3QivrmGzspbu5kEcMCGSRj0VQMk15H8FIpvEPxM1TxTMhEcZdlz2aQ4VfwQGm/GzxxHqrnwzok6NbmQLdXO/CSHPCA9NoPU+3pXV/Dy/8AB3hfwzDpqeI9Meb/AFlzKLhf3kh6n6DoPYV4+JzHC5tntKmqkVRwz5m20lKeyS78u9/XyPRo4OvgMqnJwbq1tEknpHq32v29PM7ivGv2nP8AkYNK/wCvV/8A0IV6SfGfhQDP/CQ6dx/08LXjXxq8TWXiXxPE+nEva2cRiSUjHmknJIB7dAKnj/M8FPJJ0oVYuUnGyTTeju9g4VwWJjmUakqbUUndtNbqxx1FFFfgx+oBTZv9S/8Aun+VOps3+pf/AHT/ACprcHsEH+oT/cH8qdTYP9Qn+4P5U6h7iWwUUUUhhRRRQAUUUUAdp4N+JviDQ4ktbgrqVogwqTsQ6D0D9fzzXcWHxk8PyIPten6hbt3Cqsg/PI/lXidFfWZdxrneBpqnCrzRWykr/jv+J4eL4cy3FSc507N9Vp+G34HtWpfGXQ40P2HTL64bt5m2NfzyT+lcF41+IniDxFE1sZFsbNuDBbkguPRm6n6cD2rkqKjMuM86zCm6VWryxe6irX9Xv8rjwfD2XYSSnCneS6vX/gfgHaiiivlj2wooooAKKKKACmzf6l/90/yp1Nm/1L/7p/lTW4PYIP8AUJ/uD+VOpsH+oT/cH8qdQ9xLYKKKKQwooooAKKKKACiiigAooooAKKKKACiiigAooooAKbN/qX/3T/KnU2b/AFL/AO6f5U1uD2CD/UJ/uD+VOqOGSPyU/eJ9wfxD0p3mR/8APRP++hQ07iTVh1FN8yP/AJ6J/wB9CjzI/wDnon/fQoswuh1FN8yP/non/fQo8yP/AJ6J/wB9CizC6HUU3zI/+eif99CjzI/+eif99CizC6HUU3zI/wDnon/fQo8yP/non/fQoswuh1FN8yP/AJ6J/wB9CnxK0v8Aqhv/AN3mnGEpOyVwckt2JRUot5z/AMsz+lNaGVV3NGwHrjir9hVSvyv7ifaQ7oZRTfMj/wCeif8AfQo8yP8A56J/30KzsyrodRTfMj/56J/30KPMj/56J/30KLMLodTZv9S/+6f5UeZH/wA9E/76FNlkj8l/3ifdP8Q9KEncG1Y//9k=" x="24" y="24" width="76" height="76" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="-52" y="-14" width="31.92" height="152" fill="url(#ics)" transform="rotate(22 62 62)">
+      <animate attributeName="x" values="-52;-52;145.60000000000002" keyTimes="0;0.62;1" dur="5.5s" begin="1.74s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="24.5" y="24.5" width="75" height="75" rx="17" fill="none" stroke="#fff" stroke-opacity="0.18"/>
+</g></g>
+<g class="rise" style="animation-delay:0.30s">
+  <rect x="171.4" y="24" width="134.6" height="26" rx="13" fill="#22C55E" fill-opacity="0.1" stroke="#22C55E" stroke-opacity="0.35"/>
+  <circle class="ping" cx="185.4" cy="37" r="3.5" fill="#22C55E"/>
+  <circle cx="185.4" cy="37" r="3.5" fill="#22C55E"/>
+  <text class="mono" x="196.4" y="41.2" font-size="11" fill="#86EFAC" textLength="96.6" lengthAdjust="spacing">ON GOOGLE PLAY</text>
+</g>
+<g class="rise" style="animation-delay:0.28s"><text class="sans" x="24" y="134" font-size="22" font-weight="650" fill="#E6EDF3">SohozKaj Studio</text></g>
+<g class="rise" style="animation-delay:0.34s"><text class="sans" x="24" y="160" font-size="15" fill="#6B7385">AI photo studio</text></g>
+<g class="rise" style="animation-delay:0.40s"><text class="sans" x="24" y="194" font-size="15.5" fill="#A2AAB8"><tspan fill="#E6EDF3">Passport and visa photos</tspan> in</text></g>
+<g class="rise" style="animation-delay:0.46s"><text class="sans" x="24" y="216" font-size="15.5" fill="#A2AAB8">the exact size, AI templates</text></g>
+<g class="rise" style="animation-delay:0.52s"><text class="sans" x="24" y="238" font-size="15.5" fill="#A2AAB8">and <tspan fill="#E6EDF3">bulk edits</tspan>, print-ready.</text></g>
+<g class="rise" style="animation-delay:0.60s"><rect x="24" y="264" width="38.2" height="28" rx="8.4" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/><text class="mono" x="36" y="282.5" font-size="12.5" fill="#C9D1D9" textLength="14.2" lengthAdjust="spacing">AI</text></g>
+<g class="rise" style="animation-delay:0.66s"><rect x="70.2" y="264" width="87.9" height="28" rx="8.4" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/><text class="mono" x="82.2" y="282.5" font-size="12.5" fill="#C9D1D9" textLength="63.9" lengthAdjust="spacing">Bulk edit</text></g>
+<g class="rise" style="animation-delay:0.72s"><rect x="166.1" y="264" width="102.1" height="28" rx="8.4" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/><text class="mono" x="178.1" y="282.5" font-size="12.5" fill="#C9D1D9" textLength="78.1" lengthAdjust="spacing">Print-ready</text></g>
+</svg>

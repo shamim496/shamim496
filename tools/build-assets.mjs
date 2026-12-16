@@ -219,7 +219,7 @@ const statusPill = (rightX, y, st, delay) => {
     [['p', '  '], ['k', 'role'], ['p', ': '], ['s', '"Software Engineer"'], ['p', ',']],
     [['p', '  '], ['k', 'company'], ['p', ': '], ['s', '"BDTHEMES"'], ['p', ',']],
     [['p', '  '], ['k', 'stack'], ['p', ': ['], ['s', '"WordPress"'], ['p', ', '], ['s', '"React"'], ['p', ', '], ['s', '"AI"'], ['p', '],']],
-    [['p', '  '], ['k', 'shipped'], ['p', ': '], ['s', '"7 apps on Google Play"'], ['p', ',']],
+    [['p', '  '], ['k', 'shipped'], ['p', ': '], ['s', '"11 apps on Google Play"'], ['p', ',']],
     [['p', '  '], ['k', 'from'], ['p', ': '], ['s', '"Bangladesh"'], ['p', ',']],
     [['p', '};']],
   ];
@@ -241,7 +241,7 @@ const statusPill = (rightX, y, st, delay) => {
   const meta = [
     { x: 56, k: 'BASED IN', v: 'Bogura, Bangladesh' },
     { x: 232, k: 'FOCUS', v: 'WordPress · React · AI' },
-    { x: 412, k: 'ON GOOGLE PLAY', v: '7 live apps' },
+    { x: 412, k: 'ON GOOGLE PLAY', v: '11 live apps' },
   ];
   const stars = [[520, 38], [478, 112], [548, 244], [968, 26], [984, 352], [28, 352], [318, 30], [700, 352], [460, 342]];
 
@@ -281,7 +281,7 @@ ${stars.map(([x, y], i) => `<circle class="twinkle" ${d(i * 0.55)} cx="${x}" cy=
 </g>
 <g class="rise" ${d(0.3)}>
   <text class="sans" x="56" y="194" font-size="19.5" fill="${C.sub}">I build <tspan fill="${C.text}">WordPress products</tspan>, <tspan fill="${C.text}">React</tspan> and <tspan fill="${C.text}">React Native</tspan></text>
-  <text class="sans" x="56" y="224" font-size="19.5" fill="${C.sub}">apps, and <tspan fill="${C.text}">local AI that understands Bangla</tspan>.</text>
+  <text class="sans" x="56" y="224" font-size="19.5" fill="${C.sub}">apps, and <tspan fill="${C.text}">local AI models that speak Bangla</tspan>.</text>
 </g>
 
 <rect class="draw" ${d(0.5)} x="56" y="258" width="470" height="1" fill="#FFFFFF" fill-opacity="0.1"/>
@@ -307,7 +307,7 @@ ${covers}
 <g class="fade" ${d(typedAt)}><rect class="blink" x="${wx + 46}" y="${cursorY - 13}" width="8" height="17" rx="1.5" fill="#A78BFA"/></g>
 </g>
 </g>`;
-  save('hero.svg', svg(W, H, 'Shamim Hasan, Software Engineer at BDTHEMES. I build WordPress products, React and React Native apps, and local AI that understands Bangla. 7 apps live on Google Play.', body));
+  save('hero.svg', svg(W, H, 'Shamim Hasan, Software Engineer at BDTHEMES. I build WordPress products, React and React Native apps, and local AI models that speak Bangla. 11 apps live on Google Play.', body));
 }
 
 // =====================================================================
@@ -322,11 +322,11 @@ ${covers}
     },
     {
       t: 'Mobile apps and games', tags: 'REACT NATIVE · EXPO · WEBSOCKET · POSTGRESQL', icon: 'phone', c: ['#EC4899', '#F97316'], tagC: '#F9A8D4',
-      lines: ['**7 apps live on Google Play** with React Native', 'and Expo: AI photo editing, a POS, a doctor app,', 'a question bank and **online multiplayer games**.'],
+      lines: ['**11 apps live on Google Play** with React Native', 'and Expo: AI photo editors, a POS, rent and loan', 'tools, a doctor app and **multiplayer games**.'],
     },
     {
-      t: 'Local AI for Bangla', tags: 'PYTHON · OLLAMA · RAG · EMBEDDINGS', icon: 'sparkle', c: ['#8B5CF6', '#6366F1'], tagC: '#C4B5FD',
-      lines: ['Offline assistants that find the right answer', 'with **bge-m3 embeddings** and reply in **natural**', '**Bangla** through a local LLM. No cloud API needed.'],
+      t: 'Local AI models', tags: 'PYTHON · UNSLOTH · QLORA · GGUF · OLLAMA · RAG', icon: 'sparkle', c: ['#8B5CF6', '#6366F1'], tagC: '#C4B5FD',
+      lines: ['I build and **fine-tune local AI models**: prepare the', 'data, train with **QLoRA**, export to **GGUF** and run', 'them on my own GPU. **Bangla first**, no cloud API.'],
     },
     {
       t: 'Strong fundamentals', tags: 'C · JAVA · SPRING BOOT · SOCKETS', icon: 'layers', c: ['#10B981', '#14B8A6'], tagC: '#6EE7B7',
@@ -354,58 +354,61 @@ ${tile('t' + i, x + 24, y + 24, 44, cd.c, cd.icon, -i * 1.4)}
 ${cd.lines.map((l, j) => `<text class="sans" x="${x + 24}" y="${y + 157 + j * 23}" font-size="15.5" fill="${C.sub}">${rich(l)}</text>`).join('\n')}
 </g>`;
   }).join('\n');
-  save('what-i-do.svg', svg(W, H, 'What I do: WordPress product engineering at BDTHEMES, mobile apps and games with 7 apps on Google Play, local AI for Bangla, and strong fundamentals in C and Java.',
+  save('what-i-do.svg', svg(W, H, 'What I do: WordPress product engineering at BDTHEMES, mobile apps and games with 11 apps on Google Play, building and fine-tuning local AI models for Bangla, and strong fundamentals in C and Java.',
     panel(W, H, { glows: [{ x: 0, y: 0, r: 460, c: '#3B82F6', o: 0.14 }, { x: 1000, y: 512, r: 460, c: '#8B5CF6', o: 0.14 }], grid: true }) + '\n' + parts));
 }
 
 // =====================================================================
-// APPS (real icons)
+// APPS AND GAMES: one 3-column grid of cards with the real store icons
 // =====================================================================
+// Listed in grid order, three to a row.
 const apps = [
   {
     file: 'eaipe', name: 'Eaipe', sub: 'Easy AI Photo Edit', initials: 'E', status: 'live', accent: '#C026D3',
-    lines: ['**One photo, 3000+ ideas**: pick an AI template,', 'add a photo and generate. **10K+ downloads** on', 'Google Play, in Bangla and English.'],
+    lines: ['**One photo, 3000+ ideas**: pick', 'an AI template, add a photo', 'and generate. **10K+ downloads**.'],
     chips: ['React Native', 'Expo', 'REST API'],
   },
   {
-    file: 'medhabi', name: 'Medhabi', bn: 'মেধাবী', sub: 'Question bank and exams', initials: 'M', status: 'live', accent: '#10B981',
-    lines: ['A question bank for **Bangladeshi teachers**: build', 'papers, export **PDF and OMR**, scan OMR sheets.', 'Students practise, sit online tests, climb ranks.'],
+    file: 'medhabi', name: 'Medhabi', bn: 'মেধাবী', sub: 'Question bank', initials: 'M', status: 'live', accent: '#10B981',
+    lines: ['Teachers build papers, export', '**PDF and OMR**, scan OMR sheets.', 'Students sit **online tests**.'],
     chips: ['React Native', 'Expo', 'MathJax'],
   },
   {
+    file: 'sohozkaj-studio', name: 'SohozKaj Studio', sub: 'AI photo studio', initials: 'SS', status: 'live', accent: '#F97316',
+    lines: ['**Passport and visa photos** in', 'the exact size, AI templates', 'and **bulk edits**, print-ready.'],
+    chips: ['AI', 'Bulk edit', 'Print-ready'],
+  },
+  {
     file: 'beponi', name: 'Beponi', sub: 'Smart mobile POS', initials: 'B', status: 'live', accent: '#3B82F6',
-    lines: ['The admin and POS app for **Beponi**, a SaaS ERP', 'for Bangladeshi retailers: sell, **scan barcodes**,', 'print receipts and move stock between branches.'],
-    chips: ['React Native', 'Expo', 'TanStack Query'],
+    lines: ['POS and admin app for a SaaS', 'ERP: sell, **scan barcodes**,', 'print receipts, **move stock**.'],
+    chips: ['React Native', 'TanStack Query'],
   },
   {
-    file: 'one-health', name: 'One Health', sub: 'Doctor and patient app', initials: 'OH', status: 'live', accent: '#14B8A6',
-    lines: ["A doctor's chamber app and a patient app in one:", '**live serial queue**, walk-ins, prescriptions,', 'bKash/Nagad fees and a **GPS health directory**.'],
-    chips: ['React Native', 'Expo', 'Zustand'],
-  },
-  {
-    file: 'sohozkaj', name: 'SohozKaj', bn: 'সহজ কাজ', sub: 'AI photo editor and toolkit', initials: 'SK', status: 'live', accent: '#F59E0B',
-    lines: ['One platform for **photo editing**, documents,', 'design, print and **AI tools**, with **1K+ downloads**', 'on Google Play. I work on its mobile app.'],
+    file: 'sohozkaj', name: 'SohozKaj', bn: 'সহজ কাজ', sub: 'Photo and AI toolkit', initials: 'SK', status: 'live', accent: '#F59E0B',
+    lines: ['**Photo editing**, documents,', 'design, print and **AI tools**,', 'with **1K+ downloads**.'],
     chips: ['React', 'Capacitor', 'Contributor'],
   },
   {
-    file: 'kidsvids', name: 'KidsVids', bn: 'কিডসভিডস', sub: 'Safe video player for kids', initials: 'KV', status: 'dev', accent: '#F97316',
-    lines: ["A safe video app run from the **parent's phone**:", 'YouTube playlists, **screen-time limits**, bedtime,', 'a live remote and a locked-down kids mode.'],
+    file: 'one-health', name: 'One Health', sub: 'Doctor and patient app', initials: 'OH', status: 'live', accent: '#14B8A6',
+    lines: ['A **live serial queue** for the', "doctor's chamber, prescriptions", 'and a **GPS health directory**.'],
     chips: ['React Native', 'Expo', 'Zustand'],
   },
+  {
+    file: 'rm-calculator', name: 'RM Calculator', sub: 'Credit tools for bankers', initials: 'RM', status: 'live', accent: '#34D399',
+    lines: ['A credit workbench for bank', 'RMs: **DSCR, DBR and EMI**,', 'field visits, **early warnings**.'],
+    chips: ['Fintech', 'SME credit'],
+  },
+  {
+    file: 'ashroy', name: 'Ashroy', bn: 'আশ্রয়', sub: 'Rent management', initials: 'A', status: 'live', accent: '#6366F1',
+    lines: ['Rent, flats and tenants in one', 'place: **bKash/Nagad** payments,', 'repairs and a **gate visitor log**.'],
+    chips: ['Multi-role', 'Bangla · English'],
+  },
+  {
+    file: 'snapzilo', name: 'SnapZilo', sub: 'Screenshot manager', initials: 'SZ', status: 'live', accent: '#2563EB',
+    lines: ['Reads and sorts screenshots', '**fully on the phone**, finds Wi-Fi', 'codes and orders. **Bangla search**.'],
+    chips: ['On-device OCR', 'No internet'],
+  },
 ];
-
-apps.forEach((a, i) => {
-  const W = 492, H = 260;
-  const t0 = i * 0.12;
-  const body = `${panel(W, H, { glows: [{ x: 60, y: 40, r: 240, c: a.accent, o: 0.24 }, { x: W, y: H, r: 220, c: a.accent, o: 0.09 }], grid: false, r: 16, edgeDelay: i * 0.7 })}
-<g class="rise" ${d(t0)}>${appIconImg('ai', a.file, 28, 28, 64, a.accent, a.initials, -i * 1.1)}</g>
-<g class="rise" ${d(t0 + 0.08)}><text class="sans" x="110" y="55" font-size="22" font-weight="650" fill="${C.text}">${esc(a.name)}</text></g>
-<g class="rise" ${d(t0 + 0.14)}><text class="sans" x="110" y="81" font-size="14.5" fill="${C.sub}">${a.bn ? `<tspan class="bn" fill="${C.text}">${esc(a.bn)}</tspan><tspan fill="${C.faint}">  ·  </tspan>` : ''}${esc(a.sub)}</text></g>
-${statusPill(W - 24, 26, a.status, t0 + 0.1)}
-${a.lines.map((l, j) => `<g class="rise" ${d(t0 + 0.2 + j * 0.06)}><text class="sans" x="28" y="${128 + j * 24}" font-size="16" fill="${C.sub}">${rich(l)}</text></g>`).join('\n')}
-${chipRow(28, 204, a.chips, t0 + 0.42)}`;
-  save(`app-${a.file}.svg`, svg(W, H, `${a.name}${a.bn ? ' (' + a.bn + ')' : ''}, ${a.sub}: ${a.lines.join(' ').replace(/\*\*/g, '')}`, body));
-});
 
 const games = [
   {
@@ -425,18 +428,27 @@ const games = [
   },
 ];
 
-games.forEach((g, i) => {
+// i is the card's place in the whole grid, so the entrance runs as a wave across the rows
+const gridCard = (c, i, prefix) => {
   const W = 328, H = 320;
-  const t0 = 0.75 + i * 0.12;
-  const body = `${panel(W, H, { glows: [{ x: 60, y: 50, r: 230, c: g.accent, o: 0.28 }, { x: W, y: H, r: 200, c: g.accent, o: 0.09 }], grid: false, r: 16, edgeDelay: 1 + i * 0.8 })}
-<g class="rise" ${d(t0)}>${appIconImg('gi', g.file, 24, 24, 76, g.accent, g.initials, -i * 1.3)}</g>
-${statusPill(W - 22, 24, g.status, t0 + 0.1)}
-<g class="rise" ${d(t0 + 0.08)}><text class="sans" x="24" y="134" font-size="22" font-weight="650" fill="${C.text}">${esc(g.name)}</text></g>
-<g class="rise" ${d(t0 + 0.14)}><text class="bn" x="24" y="160" font-size="16" fill="${C.muted}">${esc(g.bn)}</text></g>
-${g.lines.map((l, j) => `<g class="rise" ${d(t0 + 0.2 + j * 0.06)}><text class="sans" x="24" y="${194 + j * 22}" font-size="15.5" fill="${C.sub}">${rich(l)}</text></g>`).join('\n')}
-${chipRow(24, 264, g.chips, t0 + 0.4)}`;
-  save(`game-${g.file}.svg`, svg(W, H, `${g.name} (${g.bn}): ${g.lines.join(' ').replace(/\*\*/g, '')}`, body));
-});
+  const t0 = r2((i % 3) * 0.1 + Math.floor(i / 3) * 0.12);
+  const subLine = [
+    c.bn ? `<tspan class="bn" fill="${c.sub ? C.text : C.sub}">${esc(c.bn)}</tspan>` : '',
+    c.bn && c.sub ? `<tspan fill="${C.faint}">  ·  </tspan>` : '',
+    c.sub ? esc(c.sub) : '',
+  ].join('');
+  const body = `${panel(W, H, { glows: [{ x: 60, y: 50, r: 230, c: c.accent, o: 0.28 }, { x: W, y: H, r: 200, c: c.accent, o: 0.09 }], grid: false, r: 16, edgeDelay: (i % 4) * 0.8 })}
+<g class="rise" ${d(t0)}>${appIconImg('ic', c.file, 24, 24, 76, c.accent, c.initials, -i * 0.9)}</g>
+${statusPill(W - 22, 24, c.status, t0 + 0.1)}
+<g class="rise" ${d(t0 + 0.08)}><text class="sans" x="24" y="134" font-size="22" font-weight="650" fill="${C.text}">${esc(c.name)}</text></g>
+<g class="rise" ${d(t0 + 0.14)}><text class="sans" x="24" y="160" font-size="15" fill="${C.muted}">${subLine}</text></g>
+${c.lines.map((l, j) => `<g class="rise" ${d(t0 + 0.2 + j * 0.06)}><text class="sans" x="24" y="${194 + j * 22}" font-size="15.5" fill="${C.sub}">${rich(l)}</text></g>`).join('\n')}
+${chipRow(24, 264, c.chips, t0 + 0.4)}`;
+  const label = `${c.name}${c.bn ? ' (' + c.bn + ')' : ''}${c.sub ? ', ' + c.sub : ''}: ${c.lines.join(' ').replace(/\*\*/g, '')}`;
+  save(`${prefix}-${c.file}.svg`, svg(W, H, label, body));
+};
+apps.forEach((a, i) => gridCard(a, i, 'app'));
+games.forEach((g, i) => gridCard(g, apps.length + i, 'game'));
 
 // the server behind the games, with live traffic between the games and the server
 {
@@ -526,7 +538,7 @@ ${chipRow(28, 196, p.chips, t0 + 0.36)}`;
     ['FRONTEND', [['JavaScript', '#F7DF1E'], ['React', '#61DAFB'], ['HTML5', '#E34F26'], ['CSS3', '#4B8BF5'], ['Sass', '#CC6699'], ['Bootstrap', '#9B6FE0'], ['jQuery', '#3D9BE9']]],
     ['MOBILE', [['React Native', '#61DAFB'], ['Expo', '#E6EDF3'], ['Zustand', '#C9A27E'], ['TanStack Query', '#FF4154'], ['Reanimated', '#A78BFA']]],
     ['BACKEND', [['PHP', '#8892BF'], ['Node.js', '#5FA04E'], ['WebSocket', '#F59E0B'], ['PostgreSQL', '#6A9FD8'], ['MySQL', '#5B9BD5'], ['Java', '#ED8B00'], ['Spring Boot', '#6DB33F']]],
-    ['AI / ML', [['Python', '#FFD43B'], ['Ollama', '#E6EDF3'], ['RAG', '#A78BFA'], ['Embeddings', '#A78BFA']]],
+    ['AI / ML', [['Python', '#FFD43B'], ['PyTorch', '#EE4C2C'], ['Unsloth', '#4ADE80'], ['QLoRA', '#A78BFA'], ['GGUF', '#F472B6'], ['Ollama', '#E6EDF3'], ['RAG', '#A78BFA']]],
     ['TOOLS', [['Git', '#F05032'], ['GitHub', '#E6EDF3'], ['VS Code', '#23A9F2'], ['Vite', '#8B8FFF']]],
   ];
   const top = 26, rh = 50;
@@ -583,7 +595,7 @@ ${i < rows.length - 1 ? `<rect class="draw" ${d(0.3 + i * 0.08)} x="40" y="${y +
 // =====================================================================
 const headers = [
   ['what-i-do', '01', 'What I do', ''],
-  ['apps', '02', "Apps I'm building", '7 ON GOOGLE PLAY'],
+  ['apps', '02', "Apps I'm building", '11 ON GOOGLE PLAY'],
   ['work', '03', 'Open-source work', 'PUBLIC REPOS'],
   ['toolbox', '04', 'Toolbox', ''],
   ['activity', '05', 'GitHub activity', ''],

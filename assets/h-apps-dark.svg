@@ -31,6 +31,6 @@
 <defs><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#3D444D"/><stop offset="1" stop-color="#3D444D" stop-opacity="0.5"/></linearGradient></defs>
 <g class="rise"><text class="mono" x="2" y="40" font-size="13" font-weight="600" fill="#A78BFA">02</text></g>
 <g class="rise" style="animation-delay:0.08s"><text class="sans" x="36" y="42" font-size="26" font-weight="650" letter-spacing="-0.3" fill="#E6EDF3">Apps I'm building</text></g>
-<rect class="draw" style="animation-delay:0.25s" x="293" y="33" width="553.8" height="1" fill="url(#ln)"/>
-<g class="fade" style="animation-delay:0.60s"><circle class="pulse" cx="856.8" cy="34" r="3" fill="#A78BFA"/><text class="mono" x="1000" y="38" font-size="11.5" fill="#A78BFA" text-anchor="end" textLength="131.2" lengthAdjust="spacing">7 ON GOOGLE PLAY</text></g>
+<rect class="draw" style="animation-delay:0.25s" x="293" y="33" width="545.6" height="1" fill="url(#ln)"/>
+<g class="fade" style="animation-delay:0.60s"><circle class="pulse" cx="848.6" cy="34" r="3" fill="#A78BFA"/><text class="mono" x="1000" y="38" font-size="11.5" fill="#A78BFA" text-anchor="end" textLength="139.4" lengthAdjust="spacing">11 ON GOOGLE PLAY</text></g>
 </svg>

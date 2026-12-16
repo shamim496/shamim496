@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="492" height="260" viewBox="0 0 492 260" role="img" aria-label="Beponi, Smart mobile POS: The admin and POS app for Beponi, a SaaS ERP for Bangladeshi retailers: sell, scan barcodes, print receipts and move stock between branches.">
-<title>Beponi, Smart mobile POS: The admin and POS app for Beponi, a SaaS ERP for Bangladeshi retailers: sell, scan barcodes, print receipts and move stock between branches.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="320" viewBox="0 0 328 320" role="img" aria-label="Beponi, Smart mobile POS: POS and admin app for a SaaS ERP: sell, scan barcodes, print receipts, move stock.">
+<title>Beponi, Smart mobile POS: POS and admin app for a SaaS ERP: sell, scan barcodes, print receipts, move stock.</title>
 <style>
   .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
   .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; }
@@ -29,53 +29,52 @@
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <defs>
-  <clipPath id="clip"><rect width="492" height="260" rx="16"/></clipPath>
+  <clipPath id="clip"><rect width="328" height="320" rx="16"/></clipPath>
   <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity="0.05"/></pattern>
   <radialGradient id="gridFade" cx="0.5" cy="0" r="1"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="0.75" stop-color="#fff" stop-opacity="0"/></radialGradient>
-  <mask id="gridMask"><rect width="492" height="260" fill="url(#gridFade)"/></mask>
-  <radialGradient id="glow0"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.24"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+  <mask id="gridMask"><rect width="328" height="320" fill="url(#gridFade)"/></mask>
+  <radialGradient id="glow0"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.28"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
   <radialGradient id="glow1"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.09"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
   <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 </defs>
 <g clip-path="url(#clip)">
-  <rect width="492" height="260" fill="#0B0E14"/>
-  <circle class="breathe" style="animation-delay:0.00s" cx="60" cy="40" r="240" fill="url(#glow0)"><animate attributeName="cx" values="60;90;60" dur="14s" repeatCount="indefinite"/></circle>
-  <circle class="breathe" style="animation-delay:-2.30s" cx="492" cy="260" r="220" fill="url(#glow1)"><animate attributeName="cx" values="492;462;492" dur="17s" repeatCount="indefinite"/></circle>
+  <rect width="328" height="320" fill="#0B0E14"/>
+  <circle class="breathe" style="animation-delay:0.00s" cx="60" cy="50" r="230" fill="url(#glow0)"><animate attributeName="cx" values="60;80;60" dur="14s" repeatCount="indefinite"/></circle>
+  <circle class="breathe" style="animation-delay:-2.30s" cx="328" cy="320" r="200" fill="url(#glow1)"><animate attributeName="cx" values="328;308;328" dur="17s" repeatCount="indefinite"/></circle>
   
-  <rect x="0" y="0" width="492" height="1" fill="#fff" fill-opacity="0.06"/>
-  <rect x="-157" y="0" width="157" height="1.2" fill="url(#edge)"><animate attributeName="x" values="-157;492" dur="4s" begin="1.4s" repeatCount="indefinite"/></rect>
+  <rect x="0" y="0" width="328" height="1" fill="#fff" fill-opacity="0.06"/>
+  <rect x="-105" y="0" width="105" height="1.2" fill="url(#edge)"><animate attributeName="x" values="-105;328" dur="4s" begin="2.4s" repeatCount="indefinite"/></rect>
 </g>
-<rect x="0.5" y="0.5" width="491" height="259" rx="15.5" fill="none" stroke="#1E2533"/>
-<g class="rise" style="animation-delay:0.24s"><defs>
-  <clipPath id="aic"><rect x="28" y="28" width="64" height="64" rx="15"/></clipPath>
-  <filter id="aib" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12.8"/></filter>
-  <linearGradient id="aif" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#1E2533"/></linearGradient>
-  <linearGradient id="ais" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<rect x="0.5" y="0.5" width="327" height="319" rx="15.5" fill="none" stroke="#1E2533"/>
+<g class="rise" style="animation-delay:0.12s"><defs>
+  <clipPath id="icc"><rect x="24" y="24" width="76" height="76" rx="17"/></clipPath>
+  <filter id="icb" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="15.2"/></filter>
+  <linearGradient id="icf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#1E2533"/></linearGradient>
+  <linearGradient id="ics" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 </defs>
-<g class="float" style="animation-delay:-2.20s">
-  <rect class="breathe" style="animation-delay:-2.20s" x="34" y="38" width="52" height="52" rx="15" fill="#3B82F6" opacity="0.65" filter="url(#aib)"/>
-  <g clip-path="url(#aic)">
-    <rect x="28" y="28" width="64" height="64" fill="url(#aif)"/>
-    <text class="sans" x="60" y="70.6" font-size="29.44" font-weight="700" fill="#fff" text-anchor="middle">B</text>
-    <image href="data:image/png;base64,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" x="28" y="28" width="64" height="64" preserveAspectRatio="xMidYMid slice"/>
-    <rect x="-36" y="-4" width="26.88" height="128" fill="url(#ais)" transform="rotate(22 60 60)">
-      <animate attributeName="x" values="-36;-36;130.4" keyTimes="0;0.62;1" dur="5.5s" begin="1.86s" repeatCount="indefinite"/>
+<g class="float" style="animation-delay:-2.70s">
+  <rect class="breathe" style="animation-delay:-2.70s" x="30" y="34" width="64" height="64" rx="17" fill="#3B82F6" opacity="0.65" filter="url(#icb)"/>
+  <g clip-path="url(#icc)">
+    <rect x="24" y="24" width="76" height="76" fill="url(#icf)"/>
+    <text class="sans" x="62" y="74.59" font-size="34.96" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+    <image href="data:image/png;base64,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" x="24" y="24" width="76" height="76" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="-52" y="-14" width="31.92" height="152" fill="url(#ics)" transform="rotate(22 62 62)">
+      <animate attributeName="x" values="-52;-52;145.60000000000002" keyTimes="0;0.62;1" dur="5.5s" begin="2.01s" repeatCount="indefinite"/>
     </rect>
   </g>
-  <rect x="28.5" y="28.5" width="63" height="63" rx="15" fill="none" stroke="#fff" stroke-opacity="0.18"/>
+  <rect x="24.5" y="24.5" width="75" height="75" rx="17" fill="none" stroke="#fff" stroke-opacity="0.18"/>
 </g></g>
-<g class="rise" style="animation-delay:0.32s"><text class="sans" x="110" y="55" font-size="22" font-weight="650" fill="#E6EDF3">Beponi</text></g>
-<g class="rise" style="animation-delay:0.38s"><text class="sans" x="110" y="81" font-size="14.5" fill="#A2AAB8">Smart mobile POS</text></g>
-<g class="rise" style="animation-delay:0.34s">
-  <rect x="333.4" y="26" width="134.6" height="26" rx="13" fill="#22C55E" fill-opacity="0.1" stroke="#22C55E" stroke-opacity="0.35"/>
-  <circle class="ping" cx="347.4" cy="39" r="3.5" fill="#22C55E"/>
-  <circle cx="347.4" cy="39" r="3.5" fill="#22C55E"/>
-  <text class="mono" x="358.4" y="43.2" font-size="11" fill="#86EFAC" textLength="96.6" lengthAdjust="spacing">ON GOOGLE PLAY</text>
+<g class="rise" style="animation-delay:0.22s">
+  <rect x="171.4" y="24" width="134.6" height="26" rx="13" fill="#22C55E" fill-opacity="0.1" stroke="#22C55E" stroke-opacity="0.35"/>
+  <circle class="ping" cx="185.4" cy="37" r="3.5" fill="#22C55E"/>
+  <circle cx="185.4" cy="37" r="3.5" fill="#22C55E"/>
+  <text class="mono" x="196.4" y="41.2" font-size="11" fill="#86EFAC" textLength="96.6" lengthAdjust="spacing">ON GOOGLE PLAY</text>
 </g>
-<g class="rise" style="animation-delay:0.44s"><text class="sans" x="28" y="128" font-size="16" fill="#A2AAB8">The admin and POS app for <tspan fill="#E6EDF3">Beponi</tspan>, a SaaS ERP</text></g>
-<g class="rise" style="animation-delay:0.50s"><text class="sans" x="28" y="152" font-size="16" fill="#A2AAB8">for Bangladeshi retailers: sell, <tspan fill="#E6EDF3">scan barcodes</tspan>,</text></g>
-<g class="rise" style="animation-delay:0.56s"><text class="sans" x="28" y="176" font-size="16" fill="#A2AAB8">print receipts and move stock between branches.</text></g>
-<g class="rise" style="animation-delay:0.66s"><rect x="28" y="204" width="109.2" height="28" rx="8.4" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/><text class="mono" x="40" y="222.5" font-size="12.5" fill="#C9D1D9" textLength="85.2" lengthAdjust="spacing">React Native</text></g>
-<g class="rise" style="animation-delay:0.72s"><rect x="145.2" y="204" width="52.4" height="28" rx="8.4" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/><text class="mono" x="157.2" y="222.5" font-size="12.5" fill="#C9D1D9" textLength="28.4" lengthAdjust="spacing">Expo</text></g>
-<g class="rise" style="animation-delay:0.78s"><rect x="205.6" y="204" width="123.4" height="28" rx="8.4" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/><text class="mono" x="217.6" y="222.5" font-size="12.5" fill="#C9D1D9" textLength="99.4" lengthAdjust="spacing">TanStack Query</text></g>
+<g class="rise" style="animation-delay:0.20s"><text class="sans" x="24" y="134" font-size="22" font-weight="650" fill="#E6EDF3">Beponi</text></g>
+<g class="rise" style="animation-delay:0.26s"><text class="sans" x="24" y="160" font-size="15" fill="#6B7385">Smart mobile POS</text></g>
+<g class="rise" style="animation-delay:0.32s"><text class="sans" x="24" y="194" font-size="15.5" fill="#A2AAB8">POS and admin app for a SaaS</text></g>
+<g class="rise" style="animation-delay:0.38s"><text class="sans" x="24" y="216" font-size="15.5" fill="#A2AAB8">ERP: sell, <tspan fill="#E6EDF3">scan barcodes</tspan>,</text></g>
+<g class="rise" style="animation-delay:0.44s"><text class="sans" x="24" y="238" font-size="15.5" fill="#A2AAB8">print receipts, <tspan fill="#E6EDF3">move stock</tspan>.</text></g>
+<g class="rise" style="animation-delay:0.52s"><rect x="24" y="264" width="109.2" height="28" rx="8.4" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/><text class="mono" x="36" y="282.5" font-size="12.5" fill="#C9D1D9" textLength="85.2" lengthAdjust="spacing">React Native</text></g>
+<g class="rise" style="animation-delay:0.58s"><rect x="141.2" y="264" width="123.4" height="28" rx="8.4" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/><text class="mono" x="153.2" y="282.5" font-size="12.5" fill="#C9D1D9" textLength="99.4" lengthAdjust="spacing">TanStack Query</text></g>
 </svg>
